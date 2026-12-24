@@ -27,7 +27,7 @@
 **Total Estimated:** 0.9GB - 3.9GB
 
 ### Storage Strategy
-1. **Raw Data:** Store in scratch directory (`C:\Users\Ken\AppData\Local\hermes\cache\scratch\baker-lake-data\`)
+1. **Raw Data:** Store in scratch directory (`B:\repos\service-as-software-sim\baker-lake-purchase\raw-data\`)
 2. **Processed Data:** Store in repo (`B:\repos\service-as-software-sim\baker-lake-purchase\data\`)
 3. **Compression:** Use LAZ for LiDAR, compressed GeoTIFF for imagery
 4. **Cleanup:** Delete raw data after processing to save space
@@ -311,7 +311,7 @@ scikit-learn  # Machine learning (for classification)
 
 1. **Set up directory structure:**
    ```bash
-   mkdir -p C:\Users\Ken\AppData\Local\hermes\cache\scratch\baker-lake-data\{lidar,satellite,vector}
+   mkdir -p B:\repos\service-as-software-sim\baker-lake-purchase\raw-data\{lidar,satellite,vector}
    mkdir -p B:\repos\service-as-software-sim\baker-lake-purchase\data\{lidar-derived,satellite-derived,vector-derived,analysis-reports}
    ```
 

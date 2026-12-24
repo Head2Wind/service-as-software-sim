@@ -11,7 +11,7 @@ from pathlib import Path
 from datetime import datetime
 
 # Configuration
-SCRATCH_DIR = Path("C:/Users/Ken/AppData/Local/hermes/cache/scratch/baker-lake-data")
+SCRATCH_DIR = Path("B:/repos/service-as-software-sim/baker-lake-purchase/raw-data")
 REPO_DIR = Path("B:/repos/service-as-software-sim/baker-lake-purchase/data")
 
 # Data sources
