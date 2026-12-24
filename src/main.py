@@ -1,11 +1,11 @@
 """
-Main simulation runner for Service-as-Software freight brokerage.
+Main simulation runner for Service-as-Software.
 
-Orchestrates:
-- Market agents (generate RFQs)
-- Operator agents (quote, book, track)
-- Principal Engineer (audit all submissions)
-- Economic simulator (track metrics)
+Supports:
+- Freight brokerage simulation (LOADRUNNER)
+- Customs-as-a-service world economy simulation
+- Fleet-integrated simulation with LLM routing
+- Principal Engineer audit mode
 """
 
 import argparse
@@ -14,6 +14,108 @@ from datetime import datetime
 from src.fleet.router import FleetRouter
 from src.agents.principal_engineer import PrincipalEngineerAgent
 from src.economy.freight_brokerage import FreightBrokerageSimulation
+from src.economy.world_economy import run_world_economy_simulation
+from src.economy.fleet_simulation import run_fleet_simulation
+
+
+def run_fleet_simulation_main(scenario: str, months: int, audit: bool = False):
+    """Run the fleet-integrated world economy simulation."""
+    
+    print(f"Starting fleet-integrated simulation: {scenario}")
+    print(f"Months: {months}")
+    print(f"Audit mode: {audit}")
+    print("-" * 60)
+    
+    # Initialize fleet router
+    print("Connecting to LLM fleet...")
+    fleet = FleetRouter()
+    health = fleet.health_check()
+    print(f"Fleet status: {health}")
+    
+    # Initialize Principal Engineer
+    pe = PrincipalEngineerAgent(llm_router=fleet)
+    print("Principal Engineer initialized")
+    
+    # Initialize chance-o-meter
+    from src.prediction.chance_o_meter import ChanceOMeter
+    chance_meter = ChanceOMeter(llm_router=fleet)
+    print("Chance-o-meter initialized")
+    
+    print("-" * 60)
+    
+    # Run fleet simulation
+    results = run_fleet_simulation(
+        months=months,
+        fleet_router=fleet,
+        chance_o_meter=chance_meter
+    )
+    
+    print("\n" + "=" * 60)
+    print("SIMULATION COMPLETE")
+    print("=" * 60)
+    
+    # Save results
+    timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    output_file = f"simulations/fleet_economy_{timestamp}.json"
+    
+    with open(output_file, "w") as f:
+        json.dump({
+            "scenario": scenario,
+            "timestamp": datetime.now().isoformat(),
+            "results": results
+        }, f, indent=2, default=str)
+    
+    print(f"\nResults saved to {output_file}")
+
+
+def run_world_economy_simulation_main(scenario: str, months: int, audit: bool = False):
+    """Run the world economy simulation for customs-as-a-service."""
+    
+    print(f"Starting simulation: {scenario}")
+    print(f"Months: {months}")
+    print(f"Audit mode: {audit}")
+    print("-" * 60)
+    
+    # Initialize fleet router
+    print("Connecting to LLM fleet...")
+    fleet = FleetRouter()
+    health = fleet.health_check()
+    print(f"Fleet status: {health}")
+    
+    # Initialize Principal Engineer
+    pe = PrincipalEngineerAgent(llm_router=fleet)
+    print("Principal Engineer initialized")
+    
+    # Initialize chance-o-meter
+    from src.prediction.chance_o_meter import ChanceOMeter
+    chance_meter = ChanceOMeter(fleet_router=fleet)
+    print("Chance-o-meter initialized")
+    
+    print("-" * 60)
+    
+    # Run simulation
+    results = run_world_economy_simulation(
+        months=months,
+        fleet_router=fleet,
+        chance_o_meter=chance_meter
+    )
+    
+    print("\n" + "=" * 60)
+    print("SIMULATION COMPLETE")
+    print("=" * 60)
+    
+    # Save results
+    timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    output_file = f"simulations/world_economy_{timestamp}.json"
+    
+    with open(output_file, "w") as f:
+        json.dump({
+            "scenario": scenario,
+            "timestamp": datetime.now().isoformat(),
+            "results": results
+        }, f, indent=2, default=str)
+    
+    print(f"\nResults saved to {output_file}")
 
 
 def run_simulation(scenario: str, transactions: int, audit: bool = False):
