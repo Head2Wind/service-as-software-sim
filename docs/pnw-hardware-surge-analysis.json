@@ -1,0 +1,92 @@
+{
+  "trend": {
+    "trend": "PNW startups shifting from software to HARDWARE",
+    "key_companies": [
+      {
+        "name": "Helion",
+        "sector": "Fusion Energy",
+        "location": "Everett, WA",
+        "valuation": "$15.5B"
+      },
+      {
+        "name": "Stoke Space",
+        "sector": "Reusable Rockets",
+        "location": "Kent, WA",
+        "valuation": "Series D ~$860M"
+      },
+      {
+        "name": "Brinc",
+        "sector": "Public Safety Drones",
+        "location": "Seattle, WA",
+        "note": "Launched Seattle factory"
+      },
+      {
+        "name": "Carbon Robotics",
+        "sector": "AgTech (Laser Weeding)",
+        "location": "Seattle, WA",
+        "revenue": "$100M+"
+      },
+      {
+        "name": "Overland AI",
+        "sector": "Military Autonomous Vehicles",
+        "location": "Seattle, WA",
+        "funding": "$100M raise"
+      },
+      {
+        "name": "Starcloud",
+        "sector": "Space Data Centers",
+        "location": "Redmond, WA",
+        "valuation": "$1.1B"
+      },
+      {
+        "name": "Agility Robotics",
+        "sector": "Humanoid Robots",
+        "location": "Salem, OR",
+        "note": "Going public $2.5B deal"
+      },
+      {
+        "name": "Panthalassa",
+        "sector": "Wave-Powered AI Data Centers",
+        "location": "Oregon",
+        "funding": "$140M"
+      }
+    ],
+    "insight": "PNW is becoming a HARDWARE hub, not just software. This is the 'hardware surge' per GeekWire 200."
+  },
+  "unmet_needs": [
+    {
+      "name": "Hardware Supply Chain Coordination",
+      "problem": "8+ hardware startups in PNW, each building their own supply chains separately. No coordination = higher costs, slower iteration.",
+      "opportunity": "Shared supply chain platform for PNW hardware startups. Pool purchasing power, coordinate logistics, share supplier relationships.",
+      "why_novel": "Not a marketplace (too generic) \u2014 it's a COORDINATION PLATFORM for regional hardware ecosystem.",
+      "revenue_model": "Subscription ($500/month per startup) or % of savings",
+      "target": "Seed-to-Series B hardware startups in PNW"
+    },
+    {
+      "name": "Hardware Prototyping Network",
+      "problem": "Hardware startups need prototyping facilities (CNC, 3D printing, electronics). Each startup builds their own = expensive, slow.",
+      "opportunity": "Shared prototyping network across PNW. Book time at partner facilities, standardized pricing, quality control.",
+      "why_novel": "Not just a directory \u2014 it's a COORDINATED NETWORK with shared standards.",
+      "revenue_model": "Per-use fee (15% platform fee) or monthly membership",
+      "target": "Hardware startups, indie makers, small manufacturers"
+    },
+    {
+      "name": "Hardware Talent Pool",
+      "problem": "PNW hardware startups competing for same talent (engineers, technicians, manufacturers). High turnover, talent poaching.",
+      "opportunity": "Shared talent pool with flexible engagement models. Workers can work across multiple startups. Startups get access without full-time hires.",
+      "why_novel": "Not a job board \u2014 it's a SHARED TALENT NETWORK for hardware specialists.",
+      "revenue_model": "Placement fee (% of salary) or hourly markup",
+      "target": "Hardware startups 10-200 employees"
+    },
+    {
+      "name": "Hardware Certification & Compliance",
+      "problem": "Each hardware startup faces different certifications (FCC, UL, ISO, aerospace, medical). Expensive, slow, repetitive.",
+      "opportunity": "Certification-as-a-service platform. Pre-certify common components, share compliance documentation, reduce duplicate testing.",
+      "why_novel": "Not a consultant \u2014 it's a SHARED COMPLIANCE INFRASTRUCTURE.",
+      "revenue_model": "Per-certification fee or annual subscription",
+      "target": "Hardware startups in regulated industries"
+    }
+  ],
+  "top_pick": "Hardware Supply Chain Coordination",
+  "analysis_date": "2026-12-24T10:56:46.236611"
+}

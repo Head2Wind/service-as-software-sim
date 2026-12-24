@@ -1,0 +1,53 @@
+{
+  "indicators": {
+    "tech_layoffs": {
+      "finding": "Seattle tech job postings plunged 44% from Sept 2022 to Sept 2026",
+      "employment_drop": "12.4% decline in King County information sector since Dec 2022",
+      "job_seekers": "Potential job seekers quadrupled from 900 to 3,747",
+      "layoffs": "34 tech layoff notices filed, affecting ~10,506 workers",
+      "salary_context": "Average info sector salary: $290,455 (3x statewide average of $96,434)"
+    },
+    "economic_context": {
+      "source": "Seawall Report - Building a Resilient Seattle Economy",
+      "key_issue": "Seattle highly vulnerable due to tech dependency",
+      "regional_strategy": "New regional partnership calling for cohesive Seattle-area tech strategy",
+      "warning": "'Warning signs are flashing' per regional partnership"
+    },
+    "housing_crisis": {
+      "indicator": "Mayor Wilson Executive Order 2026-04 to accelerate housing production",
+      "context": "Housing costs skyrocketing, lack of affordable child care"
+    },
+    "small_business": {
+      "source": "2026 Chartbook on Washington Employer Firms",
+      "context": "Washington households finding it harder to make math work"
+    }
+  },
+  "gaps": [
+    {
+      "name": "Tech Worker Transition Support",
+      "gap": "10,506+ laid-off tech workers need transition support, but existing services are generic",
+      "opportunity": "AI-powered career transition platform specialized for tech workers",
+      "why_now": "Market timing - massive workforce displacement happening now"
+    },
+    {
+      "name": "Economic Diversification Tools",
+      "gap": "Region wants to diversify beyond tech, but no clear pathway for non-tech businesses",
+      "opportunity": "Platform helping non-tech businesses thrive in high-cost tech economy",
+      "why_now": "Regional strategy calling for diversification"
+    },
+    {
+      "name": "Housing Cost Mitigation",
+      "gap": "Housing costs squeezing workers, even high earners ($290K avg salary)",
+      "opportunity": "Housing affordability platform or co-living marketplace",
+      "why_now": "Executive Order shows crisis level"
+    },
+    {
+      "name": "Small Business Survival",
+      "gap": "Small businesses struggling in high-cost economy, limited capital access",
+      "opportunity": "AI-powered business operations optimizer for small business",
+      "why_now": "Washington households 'getting harder to make math work'"
+    }
+  ],
+  "top_pick": "Tech Worker Transition Support",
+  "analysis_date": "2026-12-24T10:53:26.123310"
+}

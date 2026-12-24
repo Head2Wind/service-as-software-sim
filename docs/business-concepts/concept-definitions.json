@@ -1,0 +1,99 @@
+{
+  "core_concepts": [
+    {
+      "name": "ComplianceMesh",
+      "domain": "regulatory-compliance",
+      "tagline": "AI-native SOC 2 / ISO 27001 compliance automation for SaaS startups",
+      "market_gap": "Startups spend 200+ hours and $50K+ on first SOC 2 audit. Current tools are checklist-based, not automated.",
+      "revenue_model": "Per-audit pricing: $15K-$30K per certification (vs $50K+ traditional), plus $2K/month monitoring",
+      "target_customer": "Seed-to-Series B SaaS companies (10-200 employees)",
+      "ai_agents": [
+        "Evidence Collection Agent - auto-collects screenshots, configs, policies",
+        "Control Mapping Agent - maps controls to requirements (SOC 2, ISO 27001)",
+        "Gap Detection Agent - identifies missing controls before audit",
+        "Audit Prep Agent - generates audit-ready documentation"
+      ],
+      "key_metrics": [
+        "time_to_certification_days",
+        "control_automation_percentage",
+        "audit_prep_hours_saved",
+        "customer_cost_savings_usd"
+      ]
+    },
+    {
+      "name": "DataTrust",
+      "domain": "data-governance",
+      "tagline": "Automated PII detection and anonymization for ML training data",
+      "market_gap": "Companies can't use customer data for ML due to privacy laws. Manual anonymization is slow and error-prone.",
+      "revenue_model": "Per-GB processed: $0.10/GB, or $5K/month for unlimited",
+      "target_customer": "ML/AI teams at healthcare, fintech, e-commerce companies",
+      "ai_agents": [
+        "PII Detection Agent - identifies PII in structured/unstructured data",
+        "Anonymization Agent - applies privacy-preserving transformations",
+        "Compliance Agent - validates against GDPR, CCPA, HIPAA",
+        "Quality Agent - ensures data utility after anonymization"
+      ],
+      "key_metrics": [
+        "pii_detection_accuracy",
+        "data_utilization_score",
+        "processing_speed_gbps",
+        "compliance_violations_avoided"
+      ]
+    },
+    {
+      "name": "VendorGuard",
+      "domain": "supply-chain-risk",
+      "tagline": "AI-powered vendor risk assessment and monitoring for mid-market companies",
+      "market_gap": "Mid-market companies lack security teams. Vendor risk assessments are manual, slow, and outdated.",
+      "revenue_model": "Per-vendor monitoring: $500/vendor/year, or $10K/year for unlimited",
+      "target_customer": "Mid-market companies (500-5000 employees) without large security teams",
+      "ai_agents": [
+        "Vendor Scanner Agent - scrapes public data, breach databases, news",
+        "Risk Assessment Agent - calculates risk score from multiple signals",
+        "Monitor Agent - watches for breaches, financial issues, news",
+        "Alert Agent - notifies when risk changes"
+      ],
+      "key_metrics": [
+        "vendors_monitored",
+        "breach_detection_speed_hours",
+        "false_positive_rate",
+        "risk_score_accuracy"
+      ]
+    },
+    {
+      "name": "CarbonLedger",
+      "domain": "climate-tech",
+      "tagline": "Automated carbon accounting and reduction tracking for SMB supply chains",
+      "market_gap": "Enterprise companies now demand carbon data from suppliers. SMBs have no way to calculate or track emissions.",
+      "revenue_model": "Per-report: $500/quarter, or $5K/year for unlimited reports",
+      "target_customer": "SMB suppliers (manufacturing, logistics, retail) needing to report to enterprise customers",
+      "ai_agents": [
+        "Emissions Calculator Agent - calculates Scope 1/2/3 emissions from activity data",
+        "Data Collection Agent - integrates with accounting, logistics, energy systems",
+        "Reduction Tracker Agent - tracks progress toward reduction targets",
+        "Report Generator Agent - generates customer-ready carbon reports"
+      ],
+      "key_metrics": [
+        "emissions_accuracy",
+        "report_generation_time_hours",
+        "reduction_progress_percentage",
+        "customer_retention_rate"
+      ]
+    }
+  ],
+  "wild_idea": {
+    "name": "SkillSwap",
+    "domain": "future-of-work",
+    "tagline": "AI-powered internal talent marketplace for skills-based work allocation",
+    "concept": "Instead of job titles and org charts, employees list their skills and availability. AI matches them to projects based on skills needed, not job description. Companies become skill networks, not hierarchies.",
+    "why_novel": "Challenges the fundamental assumption of job titles. Early adopters: DAO organizations, remote-first companies, consulting firms. Could replace LinkedIn + internal staffing + project management.",
+    "revenue_model": "Per-employee: $50/month, or enterprise pricing for 100+ employees",
+    "market_hypothesis": "Younger workers (Gen Z, Millennials) value skill development over titles. Remote work enables global skill matching. AI makes matching feasible at scale.",
+    "ai_agents": [
+      "Skill Extraction Agent - infers skills from work history, projects, certifications",
+      "Project Matcher Agent - matches employees to projects based on skill needs",
+      "Availability Optimizer Agent - balances workload across skill network",
+      "Career Path Agent - suggests skill development based on market demand"
+    ]
+  }
+}

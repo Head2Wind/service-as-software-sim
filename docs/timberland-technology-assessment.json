@@ -1,0 +1,238 @@
+{
+  "technology_assessment": {
+    "drone_photogrammetry": {
+      "current_state": "Commercially mature. DJI drones + processing software (Pix4D, DroneDeploy) widely used.",
+      "timberland_applications": [
+        "Tree height measurement (stereoscopic photogrammetry)",
+        "Canopy density mapping",
+        "Stand delineation",
+        "Road/infrastructure assessment",
+        "Erosion and runoff pattern identification",
+        "Timber volume estimation (combined with ground truth)"
+      ],
+      "cost": "DJI Mavic 3 Enterprise ~$3,500-$5,000. Processing software $100-$500/month.",
+      "accuracy": "\u00b15-10% for tree height, \u00b110-15% for volume (with ground truth)",
+      "limitations": [
+        "Weather dependent (cloud cover, wind)",
+        "Flight time limits (20-30 min per battery)",
+        "Large areas require multiple flights",
+        "Dense canopy can obscure ground (need LiDAR for undergrowth)"
+      ],
+      "pacific_northwest_challenge": "Frequent cloud cover in WA/OR. Need scheduling flexibility."
+    },
+    "lidar": {
+      "current_state": "Available from multiple sources:",
+      "sources": [
+        {
+          "source": "Washington DNR / County LiDAR",
+          "coverage": "Statewide coverage for most counties",
+          "resolution": "1m or better (point cloud)",
+          "cost": "FREE (public data)",
+          "access": "https://gis.dnr.wa.gov/",
+          "quality": "Good for terrain analysis, moderate for vegetation structure"
+        },
+        {
+          "source": "Drone-mounted LiDAR",
+          "coverage": "Custom (fly what you need)",
+          "resolution": "High (100+ points/m\u00b2)",
+          "cost": "$15,000-$50,000 for sensor + drone",
+          "access": "You own the data",
+          "quality": "Excellent for vegetation structure, terrain under canopy"
+        },
+        {
+          "source": "Satellite LiDAR (ICESat-2, GEDI)",
+          "coverage": "Global, but sparse",
+          "resolution": "Low (10-20m spacing)",
+          "cost": "FREE (NASA/ESA data)",
+          "access": "https://nsidc.org/",
+          "quality": "Good for canopy height models, not for detailed terrain"
+        }
+      ],
+      "timberland_applications": [
+        "Digital terrain model (DTM) under canopy",
+        "Slope stability analysis",
+        "Erosion risk assessment",
+        "Drainage pattern identification",
+        "Canopy height model (CHM)",
+        "Timber volume estimation (more accurate than photogrammetry)",
+        "Road placement optimization (avoid unstable terrain)"
+      ],
+      "accuracy": "\u00b10.1-0.3m vertical for terrain, \u00b10.5-1m for vegetation",
+      "key_insight": "WA has FREE public LiDAR coverage. This is a major advantage."
+    },
+    "satellite_imagery": {
+      "current_state": "High-resolution commercial imagery available (Planet, Maxar, Airbus)",
+      "sources": [
+        {
+          "source": "Planet Labs",
+          "resolution": "3m daily (PlanetScope), 0.5m (PlanetSuperDove)",
+          "cost": "$1,000-$5,000/year for regular monitoring",
+          "frequency": "Daily to weekly",
+          "use_case": "Change detection, forest health monitoring"
+        },
+        {
+          "source": "Maxar (DigitalGlobe)",
+          "resolution": "0.3m (WorldView-3)",
+          "cost": "$10-$30 per km\u00b2 (tasking)",
+          "frequency": "On-demand",
+          "use_case": "High-detail feature extraction"
+        },
+        {
+          "source": "Sentinel-2 (ESA)",
+          "resolution": "10m",
+          "cost": "FREE",
+          "frequency": "5-day revisit",
+          "use_case": "Vegetation indices (NDVI, NDMI), forest health"
+        }
+      ],
+      "timberland_applications": [
+        "Forest health monitoring (NDVI, chlorophyll indices)",
+        "Change detection (illegal logging, pest outbreak, fire damage)",
+        "Stand delineation and mapping",
+        "Access road condition assessment",
+        "Encroachment detection (development, agriculture)"
+      ],
+      "accuracy": "\u00b11-2 pixels for feature identification",
+      "key_insight": "Sentinel-2 is FREE and provides weekly monitoring. Planet provides daily 3m imagery."
+    },
+    "terrain_and_risk_analysis": {
+      "what_lidar_enables": [
+        {
+          "analysis": "Slope stability assessment",
+          "method": "Calculate slope from DTM, identify areas >30% gradient",
+          "risk": "Landslide risk if timber harvested without mitigation",
+          "regulatory": "Washington Forest Practices Board requires slope stability analysis for harvests >70% gradient"
+        },
+        {
+          "analysis": "Erosion risk mapping",
+          "method": "Identify drainage patterns, soil exposure risk, rill/interrill erosion potential",
+          "risk": "Sedimentation of waterways (violates WA Forest Practices Act)",
+          "regulatory": "WA requires riparian management zones (RMZs) based on stream class"
+        },
+        {
+          "analysis": "Road placement optimization",
+          "method": "Identify stable terrain for road construction, avoid unstable slopes",
+          "risk": "Road failure, erosion, sedimentation",
+          "regulatory": "WA Forest Practices Rules for primary/secondary roads"
+        },
+        {
+          "analysis": "Harvest plan optimization",
+          "method": "Identify areas for clearcut vs. selective harvest based on terrain, slope, soil",
+          "risk": "Environmental damage, regulatory violations",
+          "regulatory": "WA Forest Practices Act requires harvest plan approval"
+        }
+      ],
+      "washington_regulatory_context": [
+        "Washington Forest Practices Act (RCW 76.09)",
+        "Washington Forest Practices Board rules (WAC 222-12-050)",
+        "Requires slope stability analysis for harvests on steep terrain",
+        "Requires riparian management zones (RMZs) along waterways",
+        "Requires harvest plan approval by DNR",
+        "LiDAR-derived DTM is accepted evidence for slope analysis"
+      ]
+    }
+  },
+  "technical_feasibility": {
+    "phase_1_mvp": {
+      "what": "Use FREE public data to enhance Baker Lake-style timberland diligence",
+      "data_sources": [
+        "WA DNR LiDAR (free, statewide coverage)",
+        "Sentinel-2 satellite imagery (free, weekly)",
+        "Public GIS data (soil surveys, slope maps, stream networks)"
+      ],
+      "analysis": [
+        "Slope stability assessment from LiDAR DTM",
+        "Erosion risk mapping from terrain analysis",
+        "Forest health monitoring from Sentinel-2 NDVI",
+        "Change detection (illegal logging, pest outbreak)",
+        "Riparian management zone identification"
+      ],
+      "cost": "Minimal (compute time + storage)",
+      "timeline": "2-4 weeks to build",
+      "value_add": "Adds regulatory compliance assessment to timberland diligence"
+    },
+    "phase_2_enhanced": {
+      "what": "Add drone photogrammetry for high-detail assessment",
+      "data_sources": [
+        "Drone-mounted RGB camera (DJI Mavic 3 Enterprise ~$4,000)",
+        "Drone-mounted LiDAR (optional, ~$20,000)",
+        "Processing software (Pix4D, DroneDeploy)"
+      ],
+      "analysis": [
+        "Tree height measurement",
+        "Canopy density mapping",
+        "Stand delineation",
+        "Timber volume estimation (combined with ground truth)",
+        "Road/infrastructure assessment",
+        "Erosion pattern identification"
+      ],
+      "cost": "$5,000-$25,000 (drone + software)",
+      "timeline": "1-2 months to build capability",
+      "value_add": "Adds high-detail timber inventory and terrain assessment"
+    },
+    "phase_3_comprehensive": {
+      "what": "Full multi-modal assessment: LiDAR + photogrammetry + satellite + ground truth",
+      "data_sources": [
+        "All of Phase 1 and 2",
+        "Plus: High-resolution commercial satellite imagery (Planet, Maxar)",
+        "Plus: Ground truth data (timber cruise, soil samples)"
+      ],
+      "analysis": [
+        "Comprehensive timber inventory (volume, species, quality)",
+        "Precise terrain and slope stability analysis",
+        "Erosion and runoff risk assessment",
+        "Harvest plan optimization",
+        "Regulatory compliance verification",
+        "Change detection over time"
+      ],
+      "cost": "$25,000-$50,000 (drone + LiDAR + satellite + ground truth)",
+      "timeline": "3-6 months to build full capability",
+      "value_add": "Full-service timberland assessment, comparable to professional forester + GIS analyst"
+    }
+  },
+  "business_model": {
+    "tier_1_basic": {
+      "name": "Desktop Diligence (Phase 1)",
+      "includes": [
+        "Public GIS data analysis",
+        "LiDAR-derived terrain assessment",
+        "Satellite imagery review",
+        "Slope stability analysis",
+        "Erosion risk mapping",
+        "Regulatory compliance check"
+      ],
+      "price": "$2,500-$5,000 per property",
+      "turnaround": "3-5 days",
+      "target": "Initial screening, small parcels"
+    },
+    "tier_2_enhanced": {
+      "name": "Drone-Assisted Diligence (Phase 2)",
+      "includes": [
+        "Everything in Tier 1",
+        "Plus: Drone photogrammetry survey",
+        "Plus: Tree height measurement",
+        "Plus: Canopy density mapping",
+        "Plus: Timber volume estimation",
+        "Plus: Road/infrastructure assessment"
+      ],
+      "price": "$5,000-$15,000 per property",
+      "turnaround": "1-2 weeks (including flight scheduling)",
+      "target": "Mid-size parcels, serious buyers"
+    },
+    "tier_3_comprehensive": {
+      "name": "Full-Service Assessment (Phase 3)",
+      "includes": [
+        "Everything in Tier 2",
+        "Plus: Drone LiDAR survey",
+        "Plus: High-resolution satellite imagery",
+        "Plus: Ground truth verification",
+        "Plus: Harvest plan optimization",
+        "Plus: Regulatory compliance certification"
+      ],
+      "price": "$15,000-$50,000 per property",
+      "turnaround": "2-4 weeks",
+      "target": "Large parcels, institutional buyers, TIMOs/REITs"
+    }
+  },
+  "analysis_date": "2026-12-24T11:46:48.749732"
+}

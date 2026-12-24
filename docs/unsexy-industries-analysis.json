@@ -1,0 +1,138 @@
+{
+  "market_landscape": {
+    "existing_tools": [
+      {
+        "name": "AtlasIQ",
+        "what": "Deal Score 0-100, 155M+ parcels, 47 weighted factors",
+        "depth": "SHALLOW"
+      },
+      {
+        "name": "LandLogic",
+        "what": "AI parcel intelligence, conversational AI",
+        "depth": "SHALLOW"
+      },
+      {
+        "name": "ArchiWise",
+        "what": "160M+ parcels, 600K GIS layers, off-market deals",
+        "depth": "SHALLOW"
+      },
+      {
+        "name": "Acres",
+        "what": "$40B+ land decisions annually, enterprise platform",
+        "depth": "SHALLOW"
+      },
+      {
+        "name": "LandPrism",
+        "what": "Title documents + spatial layers in one workspace",
+        "depth": "MEDIUM"
+      },
+      {
+        "name": "Estate Optimized",
+        "what": "Rural property intelligence, Wine Country focus",
+        "depth": "MEDIUM"
+      },
+      {
+        "name": "Natural Confluence",
+        "what": "Confluence AI for timberland/farmland investment",
+        "depth": "MEDIUM"
+      }
+    ],
+    "the_gap": "All existing tools do PARCEL LOOKUP + ZONING + COMPS. NONE do DEEP DILIGENCE like Baker Lake research.",
+    "what_baker_lake_did": [
+      "Title/deed chain analysis with OCR of historical documents",
+      "Risk register with severity/probability/mitigation/offer-impact",
+      "Multi-parcel package analysis (not single parcel)",
+      "Utility infrastructure verification (septic/well/power)",
+      "Zoning/land-use legality assessment (IF-NRL constraints)",
+      "Water rights / PSE / reservoir access analysis",
+      "Timber rights and harvest economics",
+      "Valuation ranges (conservative/working/optimistic) with conditions",
+      "Listing agent opening brief with specific questions",
+      "Hard-stop/reprice triggers",
+      "Decision rules for each risk category",
+      "Source citations for every claim"
+    ]
+  },
+  "unsexy_industries": [
+    {
+      "name": "Timberland Acquisition & Management",
+      "why_unsexy": "Forests, dirt, trees \u2014 not 'tech'",
+      "market_size": "Weyerhaeuser alone: 2.5M acres in WA/OR, $95M for 10K acres in WA (Aug 2025)",
+      "current_tools": "FORVAL-XL (Excel macro from 1990s), INFLOR Forest (enterprise), Natural Confluence (AI, early)",
+      "the_baker_lake_pattern": [
+        "Timber cruise analysis (volume, species, quality)",
+        "Access/road infrastructure verification",
+        "Current-use tax status (RCW 84.33) analysis",
+        "Harvest economics modeling",
+        "Environmental constraints (riparian buffers, wetlands, endangered species)",
+        "Ownership history and title chain",
+        "Comp analysis against recent timberland sales",
+        "Risk register (fire, pest, market, regulatory)"
+      ],
+      "who_pays": "TIMOs (Timberland Investment Management Organizations), REITs, family offices, conservation buyers",
+      "revenue_model": "$2,500-$15,000 per property diligence packet",
+      "why_ai_wins": "Manual timberland diligence takes weeks. AI can do it in hours. The Baker Lake pattern is the template.",
+      "pacific_northwest_angle": "WA has massive timberland activity \u2014 Weyerhaeuser, Rayonier, Plum Creek. 2.5M acres in WA/OR alone."
+    },
+    {
+      "name": "Renewable Energy Site Assessment",
+      "why_unsexy": "Land, wires, permits \u2014 not 'tech'",
+      "market_size": "India alone: 25 transmission projects facing land acquisition hurdles (Feb 2026)",
+      "current_tools": "IRENA site assessment (pre-feasibility), GIS-based multicriteria analysis",
+      "the_baker_lake_pattern": [
+        "Land ownership and title chain",
+        "Zoning/permitting constraints",
+        "Grid interconnection proximity and capacity",
+        "Environmental constraints (wetlands, endangered species, cultural resources)",
+        "Access/road infrastructure",
+        "Wind/solar resource assessment",
+        "Community impact and land use assessment",
+        "Risk register (permitting delay, community opposition, grid constraints)"
+      ],
+      "who_pays": "Solar/wind developers, transmission utilities, infrastructure funds",
+      "revenue_model": "$5,000-$50,000 per site assessment",
+      "why_ai_wins": "Site assessment is manual, slow, and expensive. AI can automate 80% of the diligence.",
+      "pacific_northwest_angle": "WA has massive renewable energy potential (wind, solar, hydro). Transmission line siting is contentious."
+    },
+    {
+      "name": "Water Rights & Hydroelectric Asset Analysis",
+      "why_unsexy": "Water, pipes, dams \u2014 not 'tech'",
+      "market_size": "PSE Baker River Hydro Project, FERC licensing, 102 GW floating solar potential in India",
+      "current_tools": "FERC filings, state water rights databases, manual analysis",
+      "the_baker_lake_pattern": [
+        "Water rights verification (prior appropriation, riparian, etc.)",
+        "FERC licensing status and compliance",
+        "Reservoir/dam infrastructure assessment",
+        "Environmental compliance (flow requirements, fish passage, water quality)",
+        "Power purchase agreement analysis",
+        "Risk register (drought, regulatory change, infrastructure failure)",
+        "Valuation based on generation capacity and PPA terms"
+      ],
+      "who_pays": "Hydroelectric operators, renewable energy developers, infrastructure funds, conservation buyers",
+      "revenue_model": "$10,000-$100,000 per asset analysis",
+      "why_ai_wins": "Water rights are complex, fragmented, and poorly documented. AI can synthesize from public records.",
+      "pacific_northwest_angle": "WA has massive hydroelectric potential (PSE, AVA, etc.). Water rights are critical for renewable energy."
+    },
+    {
+      "name": "Agricultural Land Conversion & Carbon Farming Assessment",
+      "why_unsexy": "Farms, soil, crops \u2014 not 'tech'",
+      "market_size": "Carbon farming market growing rapidly, agricultural land conversion for solar/wind",
+      "current_tools": "Soil testing labs, manual carbon accounting, limited conversion analysis",
+      "the_baker_lake_pattern": [
+        "Soil health and carbon sequestration potential",
+        "Agricultural land value vs. conversion value",
+        "Zoning/permitting for conversion (solar, wind, development)",
+        "Water rights and irrigation infrastructure",
+        "Carbon credit eligibility and pricing",
+        "Risk register (soil degradation, market volatility, regulatory change)",
+        "Valuation under different use scenarios"
+      ],
+      "who_pays": "Farmers, carbon credit buyers, solar/wind developers, conservation buyers",
+      "revenue_model": "$1,000-$10,000 per farm assessment",
+      "why_ai_wins": "Carbon farming is new, complex, and poorly understood. AI can model scenarios and assess conversion potential.",
+      "pacific_northwest_angle": "WA has significant agricultural land (Wine Country, wheat, etc.). Carbon farming and solar conversion are contentious."
+    }
+  ],
+  "top_pick": "Timberland Acquisition & Management",
+  "analysis_date": "2026-12-24T11:17:51.107715"
+}
