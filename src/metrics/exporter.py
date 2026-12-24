@@ -50,10 +50,10 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "world_economy"},
                 "time": timestamp,
                 "fields": {
-                    "value_usd": metrics.get("total_value_usd", 0),
-                    "shipment_count": metrics.get("total_shipments", 0),
-                    "duty_paid": metrics.get("total_duty_paid", 0),
-                    "duty_drawback": metrics.get("total_duty_drawback", 0)
+                    "value_usd": float(metrics.get("total_value_usd", 0)),
+                    "shipment_count": int(metrics.get("total_shipments", 0)),
+                    "duty_paid": float(metrics.get("total_duty_paid", 0)),
+                    "duty_drawback": float(metrics.get("total_duty_drawback", 0))
                 }
             })
             
@@ -63,8 +63,8 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "world_economy"},
                 "time": timestamp,
                 "fields": {
-                    "accuracy": metrics.get("classification_accuracy", 0),
-                    "audit_rate": metrics.get("audit_rate", 0)
+                    "accuracy": float(metrics.get("classification_accuracy", 0)),
+                    "audit_rate": float(metrics.get("audit_rate", 0))
                 }
             })
             
@@ -78,9 +78,9 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "world_economy"},
                 "time": timestamp,
                 "fields": {
-                    "revenue_usd": revenue,
-                    "costs_usd": costs,
-                    "gross_margin": gross_margin
+                    "revenue_usd": float(revenue),
+                    "costs_usd": float(costs),
+                    "gross_margin": float(gross_margin)
                 }
             })
             
@@ -91,8 +91,8 @@ class SimulationMetricsExporter:
                     "tags": {"simulation": "world_economy"},
                     "time": timestamp,
                     "fields": {
-                        "duty_rate": metrics.get("average_duty_rate", 0),
-                        "total_duty": metrics.get("total_duty_paid", 0)
+                        "duty_rate": float(metrics.get("average_duty_rate", 0)),
+                        "total_duty": float(metrics.get("total_duty_paid", 0))
                     }
                 })
         
@@ -117,8 +117,8 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "fleet"},
                 "time": timestamp,
                 "fields": {
-                    "total_calls": fleet_stats.get("total_calls", 0),
-                    "errors": fleet_stats.get("errors", 0)
+                    "total_calls": int(fleet_stats.get("total_calls", 0)),
+                    "errors": int(fleet_stats.get("errors", 0))
                 }
             })
         
@@ -131,8 +131,8 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "fleet", "task": "classification"},
                 "time": timestamp,
                 "fields": {
-                    "confidence": avg_confidence,
-                    "count": len(classifications)
+                    "confidence": float(avg_confidence),
+                    "count": int(len(classifications))
                 }
             })
         
@@ -145,8 +145,8 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "fleet", "task": "prediction"},
                 "time": timestamp,
                 "fields": {
-                    "probability": avg_probability,
-                    "count": len(tariff_predictions)
+                    "probability": float(avg_probability),
+                    "count": int(len(tariff_predictions))
                 }
             })
         
@@ -158,7 +158,7 @@ class SimulationMetricsExporter:
                 "tags": {"simulation": "fleet"},
                 "time": timestamp,
                 "fields": {
-                    "sentiment_score": sentiment.get("sentiment_score", 0)
+                    "sentiment_score": float(sentiment.get("sentiment_score", 0))
                 }
             })
         
