@@ -1,0 +1,514 @@
+{
+  "scenario": "freight-brokerage",
+  "timestamp": "2026-12-23T19:31:04.397031",
+  "metrics": {
+    "total_transactions": 50,
+    "total_revenue": 155832.5,
+    "total_costs": 123698.3,
+    "gross_profit": 32134.2,
+    "gross_margin": 0.206,
+    "avg_revenue_per_load": 3116.65
+  },
+  "transactions": [
+    {
+      "transaction_id": "load_1",
+      "rfq_id": "rfq_1",
+      "status": "booked",
+      "carrier_id": "carrier_43",
+      "revenue": 2057.5,
+      "cost": 1672.48,
+      "gross_profit": 385.02,
+      "timestamp": "2026-12-23T19:31:04.394265"
+    },
+    {
+      "transaction_id": "load_2",
+      "rfq_id": "rfq_2",
+      "status": "booked",
+      "carrier_id": "carrier_37",
+      "revenue": 1755.0,
+      "cost": 1421.11,
+      "gross_profit": 333.89,
+      "timestamp": "2026-12-23T19:31:04.394290"
+    },
+    {
+      "transaction_id": "load_3",
+      "rfq_id": "rfq_3",
+      "status": "booked",
+      "carrier_id": "carrier_63",
+      "revenue": 4272.5,
+      "cost": 3491.27,
+      "gross_profit": 781.23,
+      "timestamp": "2026-12-23T19:31:04.394323"
+    },
+    {
+      "transaction_id": "load_4",
+      "rfq_id": "rfq_4",
+      "status": "booked",
+      "carrier_id": "carrier_11",
+      "revenue": 1455.0,
+      "cost": 1120.45,
+      "gross_profit": 334.55,
+      "timestamp": "2026-12-23T19:31:04.394341"
+    },
+    {
+      "transaction_id": "load_5",
+      "rfq_id": "rfq_5",
+      "status": "booked",
+      "carrier_id": "carrier_88",
+      "revenue": 4475.0,
+      "cost": 3509.07,
+      "gross_profit": 965.93,
+      "timestamp": "2026-12-23T19:31:04.394358"
+    },
+    {
+      "transaction_id": "load_6",
+      "rfq_id": "rfq_6",
+      "status": "booked",
+      "carrier_id": "carrier_25",
+      "revenue": 3257.5,
+      "cost": 2499.71,
+      "gross_profit": 757.79,
+      "timestamp": "2026-12-23T19:31:04.394386"
+    },
+    {
+      "transaction_id": "load_7",
+      "rfq_id": "rfq_7",
+      "status": "booked",
+      "carrier_id": "carrier_59",
+      "revenue": 3505.0,
+      "cost": 2787.6,
+      "gross_profit": 717.4,
+      "timestamp": "2026-12-23T19:31:04.394717"
+    },
+    {
+      "transaction_id": "load_8",
+      "rfq_id": "rfq_8",
+      "status": "booked",
+      "carrier_id": "carrier_62",
+      "revenue": 3005.0,
+      "cost": 2356.58,
+      "gross_profit": 648.42,
+      "timestamp": "2026-12-23T19:31:04.394740"
+    },
+    {
+      "transaction_id": "load_9",
+      "rfq_id": "rfq_9",
+      "status": "booked",
+      "carrier_id": "carrier_94",
+      "revenue": 4225.0,
+      "cost": 3428.37,
+      "gross_profit": 796.63,
+      "timestamp": "2026-12-23T19:31:04.394759"
+    },
+    {
+      "transaction_id": "load_10",
+      "rfq_id": "rfq_10",
+      "status": "booked",
+      "carrier_id": "carrier_9",
+      "revenue": 4722.5,
+      "cost": 3863.04,
+      "gross_profit": 859.46,
+      "timestamp": "2026-12-23T19:31:04.394777"
+    },
+    {
+      "transaction_id": "load_11",
+      "rfq_id": "rfq_11",
+      "status": "booked",
+      "carrier_id": "carrier_83",
+      "revenue": 2790.0,
+      "cost": 2103.06,
+      "gross_profit": 686.94,
+      "timestamp": "2026-12-23T19:31:04.394795"
+    },
+    {
+      "transaction_id": "load_12",
+      "rfq_id": "rfq_12",
+      "status": "booked",
+      "carrier_id": "carrier_32",
+      "revenue": 2795.0,
+      "cost": 2304.43,
+      "gross_profit": 490.57,
+      "timestamp": "2026-12-23T19:31:04.394839"
+    },
+    {
+      "transaction_id": "load_13",
+      "rfq_id": "rfq_13",
+      "status": "booked",
+      "carrier_id": "carrier_49",
+      "revenue": 3090.0,
+      "cost": 2341.91,
+      "gross_profit": 748.09,
+      "timestamp": "2026-12-23T19:31:04.394889"
+    },
+    {
+      "transaction_id": "load_14",
+      "rfq_id": "rfq_14",
+      "status": "booked",
+      "carrier_id": "carrier_65",
+      "revenue": 2460.0,
+      "cost": 1887.46,
+      "gross_profit": 572.54,
+      "timestamp": "2026-12-23T19:31:04.394979"
+    },
+    {
+      "transaction_id": "load_15",
+      "rfq_id": "rfq_15",
+      "status": "booked",
+      "carrier_id": "carrier_57",
+      "revenue": 3105.0,
+      "cost": 2381.1,
+      "gross_profit": 723.9,
+      "timestamp": "2026-12-23T19:31:04.395035"
+    },
+    {
+      "transaction_id": "load_16",
+      "rfq_id": "rfq_16",
+      "status": "booked",
+      "carrier_id": "carrier_34",
+      "revenue": 3930.0,
+      "cost": 3322.29,
+      "gross_profit": 607.71,
+      "timestamp": "2026-12-23T19:31:04.395088"
+    },
+    {
+      "transaction_id": "load_17",
+      "rfq_id": "rfq_17",
+      "status": "booked",
+      "carrier_id": "carrier_96",
+      "revenue": 4865.0,
+      "cost": 3654.73,
+      "gross_profit": 1210.27,
+      "timestamp": "2026-12-23T19:31:04.395215"
+    },
+    {
+      "transaction_id": "load_18",
+      "rfq_id": "rfq_18",
+      "status": "booked",
+      "carrier_id": "carrier_3",
+      "revenue": 2130.0,
+      "cost": 1641.9,
+      "gross_profit": 488.1,
+      "timestamp": "2026-12-23T19:31:04.395263"
+    },
+    {
+      "transaction_id": "load_19",
+      "rfq_id": "rfq_19",
+      "status": "booked",
+      "carrier_id": "carrier_81",
+      "revenue": 1755.0,
+      "cost": 1443.13,
+      "gross_profit": 311.87,
+      "timestamp": "2026-12-23T19:31:04.395291"
+    },
+    {
+      "transaction_id": "load_20",
+      "rfq_id": "rfq_20",
+      "status": "booked",
+      "carrier_id": "carrier_58",
+      "revenue": 2300.0,
+      "cost": 1845.5,
+      "gross_profit": 454.5,
+      "timestamp": "2026-12-23T19:31:04.395314"
+    },
+    {
+      "transaction_id": "load_21",
+      "rfq_id": "rfq_21",
+      "status": "booked",
+      "carrier_id": "carrier_18",
+      "revenue": 2352.5,
+      "cost": 1827.73,
+      "gross_profit": 524.77,
+      "timestamp": "2026-12-23T19:31:04.395336"
+    },
+    {
+      "transaction_id": "load_22",
+      "rfq_id": "rfq_22",
+      "status": "booked",
+      "carrier_id": "carrier_59",
+      "revenue": 1597.5,
+      "cost": 1254.68,
+      "gross_profit": 342.82,
+      "timestamp": "2026-12-23T19:31:04.395359"
+    },
+    {
+      "transaction_id": "load_23",
+      "rfq_id": "rfq_23",
+      "status": "booked",
+      "carrier_id": "carrier_15",
+      "revenue": 4012.5,
+      "cost": 3030.35,
+      "gross_profit": 982.15,
+      "timestamp": "2026-12-23T19:31:04.395381"
+    },
+    {
+      "transaction_id": "load_24",
+      "rfq_id": "rfq_24",
+      "status": "booked",
+      "carrier_id": "carrier_57",
+      "revenue": 2412.5,
+      "cost": 1930.61,
+      "gross_profit": 481.89,
+      "timestamp": "2026-12-23T19:31:04.395403"
+    },
+    {
+      "transaction_id": "load_25",
+      "rfq_id": "rfq_25",
+      "status": "booked",
+      "carrier_id": "carrier_53",
+      "revenue": 2315.0,
+      "cost": 1923.43,
+      "gross_profit": 391.57,
+      "timestamp": "2026-12-23T19:31:04.395462"
+    },
+    {
+      "transaction_id": "load_26",
+      "rfq_id": "rfq_26",
+      "status": "booked",
+      "carrier_id": "carrier_25",
+      "revenue": 1267.5,
+      "cost": 1072.33,
+      "gross_profit": 195.17,
+      "timestamp": "2026-12-23T19:31:04.395484"
+    },
+    {
+      "transaction_id": "load_27",
+      "rfq_id": "rfq_27",
+      "status": "booked",
+      "carrier_id": "carrier_90",
+      "revenue": 2525.0,
+      "cost": 2035.65,
+      "gross_profit": 489.35,
+      "timestamp": "2026-12-23T19:31:04.395525"
+    },
+    {
+      "transaction_id": "load_28",
+      "rfq_id": "rfq_28",
+      "status": "booked",
+      "carrier_id": "carrier_57",
+      "revenue": 1472.5,
+      "cost": 1143.25,
+      "gross_profit": 329.25,
+      "timestamp": "2026-12-23T19:31:04.395552"
+    },
+    {
+      "transaction_id": "load_29",
+      "rfq_id": "rfq_29",
+      "status": "booked",
+      "carrier_id": "carrier_6",
+      "revenue": 3517.5,
+      "cost": 2658.16,
+      "gross_profit": 859.34,
+      "timestamp": "2026-12-23T19:31:04.395579"
+    },
+    {
+      "transaction_id": "load_30",
+      "rfq_id": "rfq_30",
+      "status": "booked",
+      "carrier_id": "carrier_94",
+      "revenue": 4692.5,
+      "cost": 3954.02,
+      "gross_profit": 738.48,
+      "timestamp": "2026-12-23T19:31:04.395636"
+    },
+    {
+      "transaction_id": "load_31",
+      "rfq_id": "rfq_31",
+      "status": "booked",
+      "carrier_id": "carrier_58",
+      "revenue": 4642.5,
+      "cost": 3757.44,
+      "gross_profit": 885.06,
+      "timestamp": "2026-12-23T19:31:04.395670"
+    },
+    {
+      "transaction_id": "load_32",
+      "rfq_id": "rfq_32",
+      "status": "booked",
+      "carrier_id": "carrier_68",
+      "revenue": 3090.0,
+      "cost": 2412.65,
+      "gross_profit": 677.35,
+      "timestamp": "2026-12-23T19:31:04.395693"
+    },
+    {
+      "transaction_id": "load_33",
+      "rfq_id": "rfq_33",
+      "status": "booked",
+      "carrier_id": "carrier_22",
+      "revenue": 3890.0,
+      "cost": 3170.36,
+      "gross_profit": 719.64,
+      "timestamp": "2026-12-23T19:31:04.395715"
+    },
+    {
+      "transaction_id": "load_34",
+      "rfq_id": "rfq_34",
+      "status": "booked",
+      "carrier_id": "carrier_100",
+      "revenue": 1910.0,
+      "cost": 1475.4,
+      "gross_profit": 434.6,
+      "timestamp": "2026-12-23T19:31:04.395757"
+    },
+    {
+      "transaction_id": "load_35",
+      "rfq_id": "rfq_35",
+      "status": "booked",
+      "carrier_id": "carrier_89",
+      "revenue": 3875.0,
+      "cost": 2935.12,
+      "gross_profit": 939.88,
+      "timestamp": "2026-12-23T19:31:04.395780"
+    },
+    {
+      "transaction_id": "load_36",
+      "rfq_id": "rfq_36",
+      "status": "booked",
+      "carrier_id": "carrier_45",
+      "revenue": 2645.0,
+      "cost": 2008.4,
+      "gross_profit": 636.6,
+      "timestamp": "2026-12-23T19:31:04.395803"
+    },
+    {
+      "transaction_id": "load_37",
+      "rfq_id": "rfq_37",
+      "status": "booked",
+      "carrier_id": "carrier_47",
+      "revenue": 1707.5,
+      "cost": 1346.45,
+      "gross_profit": 361.05,
+      "timestamp": "2026-12-23T19:31:04.395824"
+    },
+    {
+      "transaction_id": "load_38",
+      "rfq_id": "rfq_38",
+      "status": "booked",
+      "carrier_id": "carrier_33",
+      "revenue": 2975.0,
+      "cost": 2416.19,
+      "gross_profit": 558.81,
+      "timestamp": "2026-12-23T19:31:04.395846"
+    },
+    {
+      "transaction_id": "load_39",
+      "rfq_id": "rfq_39",
+      "status": "booked",
+      "carrier_id": "carrier_36",
+      "revenue": 1272.5,
+      "cost": 965.41,
+      "gross_profit": 307.09,
+      "timestamp": "2026-12-23T19:31:04.395868"
+    },
+    {
+      "transaction_id": "load_40",
+      "rfq_id": "rfq_40",
+      "status": "booked",
+      "carrier_id": "carrier_8",
+      "revenue": 4870.0,
+      "cost": 4051.56,
+      "gross_profit": 818.44,
+      "timestamp": "2026-12-23T19:31:04.395907"
+    },
+    {
+      "transaction_id": "load_41",
+      "rfq_id": "rfq_41",
+      "status": "booked",
+      "carrier_id": "carrier_85",
+      "revenue": 2455.0,
+      "cost": 2035.08,
+      "gross_profit": 419.92,
+      "timestamp": "2026-12-23T19:31:04.395929"
+    },
+    {
+      "transaction_id": "load_42",
+      "rfq_id": "rfq_42",
+      "status": "booked",
+      "carrier_id": "carrier_73",
+      "revenue": 1602.5,
+      "cost": 1218.31,
+      "gross_profit": 384.19,
+      "timestamp": "2026-12-23T19:31:04.395951"
+    },
+    {
+      "transaction_id": "load_43",
+      "rfq_id": "rfq_43",
+      "status": "booked",
+      "carrier_id": "carrier_87",
+      "revenue": 4242.5,
+      "cost": 3359.05,
+      "gross_profit": 883.45,
+      "timestamp": "2026-12-23T19:31:04.395990"
+    },
+    {
+      "transaction_id": "load_44",
+      "rfq_id": "rfq_44",
+      "status": "booked",
+      "carrier_id": "carrier_31",
+      "revenue": 4940.0,
+      "cost": 3807.91,
+      "gross_profit": 1132.09,
+      "timestamp": "2026-12-23T19:31:04.396013"
+    },
+    {
+      "transaction_id": "load_45",
+      "rfq_id": "rfq_45",
+      "status": "booked",
+      "carrier_id": "carrier_17",
+      "revenue": 3680.0,
+      "cost": 3052.33,
+      "gross_profit": 627.67,
+      "timestamp": "2026-12-23T19:31:04.396035"
+    },
+    {
+      "transaction_id": "load_46",
+      "rfq_id": "rfq_46",
+      "status": "booked",
+      "carrier_id": "carrier_43",
+      "revenue": 4505.0,
+      "cost": 3404.76,
+      "gross_profit": 1100.24,
+      "timestamp": "2026-12-23T19:31:04.396058"
+    },
+    {
+      "transaction_id": "load_47",
+      "rfq_id": "rfq_47",
+      "status": "booked",
+      "carrier_id": "carrier_53",
+      "revenue": 4945.0,
+      "cost": 4022.26,
+      "gross_profit": 922.74,
+      "timestamp": "2026-12-23T19:31:04.396093"
+    },
+    {
+      "transaction_id": "load_48",
+      "rfq_id": "rfq_48",
+      "status": "booked",
+      "carrier_id": "carrier_82",
+      "revenue": 1610.0,
+      "cost": 1268.98,
+      "gross_profit": 341.02,
+      "timestamp": "2026-12-23T19:31:04.396133"
+    },
+    {
+      "transaction_id": "load_49",
+      "rfq_id": "rfq_49",
+      "status": "booked",
+      "carrier_id": "carrier_59",
+      "revenue": 4242.5,
+      "cost": 3375.89,
+      "gross_profit": 866.61,
+      "timestamp": "2026-12-23T19:31:04.396195"
+    },
+    {
+      "transaction_id": "load_50",
+      "rfq_id": "rfq_50",
+      "status": "booked",
+      "carrier_id": "carrier_99",
+      "revenue": 4617.5,
+      "cost": 3709.35,
+      "gross_profit": 908.15,
+      "timestamp": "2026-12-23T19:31:04.396246"
+    }
+  ]
+}
