@@ -88,7 +88,7 @@ def run_world_economy_simulation_main(scenario: str, months: int, audit: bool = 
     
     # Initialize chance-o-meter
     from src.prediction.chance_o_meter import ChanceOMeter
-    chance_meter = ChanceOMeter(fleet_router=fleet)
+    chance_meter = ChanceOMeter(llm_router=fleet)
     print("Chance-o-meter initialized")
     
     print("-" * 60)
@@ -207,18 +207,38 @@ def run_simulation(scenario: str, transactions: int, audit: bool = False):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run Service-as-Software freight brokerage simulation")
-    parser.add_argument("--scenario", default="freight-brokerage", help="Simulation scenario")
-    parser.add_argument("--transactions", type=int, default=100, help="Number of transactions to simulate")
+    parser = argparse.ArgumentParser(description="Service-as-Software simulation runner")
+    parser.add_argument(
+        "--mode",
+        choices=["freight", "world-economy", "fleet"],
+        default="world-economy",
+        help="Simulation mode: freight (LOADRUNNER), world-economy (customs-as-a-service), or fleet (LLM-integrated)"
+    )
+    parser.add_argument("--scenario", default="baseline", help="Simulation scenario name")
+    parser.add_argument("--months", type=int, default=12, help="Months to simulate (world-economy/fleet modes)")
+    parser.add_argument("--transactions", type=int, default=100, help="Number of transactions (freight mode)")
     parser.add_argument("--audit", action="store_true", help="Enable Principal Engineer audit")
     
     args = parser.parse_args()
     
-    run_simulation(
-        scenario=args.scenario,
-        transactions=args.transactions,
-        audit=args.audit
-    )
+    if args.mode == "freight":
+        run_simulation(
+            scenario=args.scenario,
+            transactions=args.transactions,
+            audit=args.audit
+        )
+    elif args.mode == "world-economy":
+        run_world_economy_simulation_main(
+            scenario=args.scenario,
+            months=args.months,
+            audit=args.audit
+        )
+    elif args.mode == "fleet":
+        run_fleet_simulation_main(
+            scenario=args.scenario,
+            months=args.months,
+            audit=args.audit
+        )
 
 
 if __name__ == "__main__":

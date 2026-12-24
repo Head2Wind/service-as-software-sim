@@ -1,0 +1,464 @@
+{
+  "scenario": "baseline",
+  "timestamp": "2026-12-23T21:28:31.020485",
+  "results": {
+    "total_flows": 28059,
+    "tariff_events": 1,
+    "metrics": {
+      "total_shipments": 28059,
+      "total_value_usd": 33151834710.05,
+      "total_duty_paid": 1191735699.36,
+      "total_duty_drawback": 59586784.967999995,
+      "classification_accuracy": 0.9482162585979543,
+      "audit_rate": 0.05898285755016216,
+      "tariff_events_triggered": 1,
+      "revenue_usd": 982065,
+      "costs_usd": 224472.0
+    },
+    "market_sentiment": {
+      "sentiment_score": 0.75,
+      "key_risks": [
+        "Tariff volatility",
+        "Classification accuracy requirements"
+      ],
+      "opportunities": [
+        "AI-powered classification",
+        "Real-time tariff monitoring"
+      ]
+    },
+    "tariff_predictions": [
+      {
+        "hts_code": "8483.37.1",
+        "country": "MX",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8481.57.5",
+        "country": "JP",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "7318.52.8",
+        "country": "KR",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8483.97.6",
+        "country": "IT",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8483.98.5",
+        "country": "JP",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "6307.28.0",
+        "country": "IT",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8517.20.5",
+        "country": "JP",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8542.68.4",
+        "country": "DE",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "9403.44.6",
+        "country": "TW",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "7318.85.9",
+        "country": "KR",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      }
+    ],
+    "fleet_classifications": [
+      {
+        "flow_id": "flow_21596",
+        "provided_hts": "8482.22.2",
+        "classification_code": "8482.22.2",
+        "confidence": 0.9179752205713763,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_24262",
+        "provided_hts": "8517.33.7",
+        "classification_code": "8517.33.7",
+        "confidence": 0.8512799862005959,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_15407",
+        "provided_hts": "8482.88.3",
+        "classification_code": "8482.88.3",
+        "confidence": 0.896814252723646,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_263",
+        "provided_hts": "6307.26.0",
+        "classification_code": "6307.26.0",
+        "confidence": 0.8780392520129467,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_12898",
+        "provided_hts": "8483.80.9",
+        "classification_code": "8483.80.9",
+        "confidence": 0.879704395474179,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_18715",
+        "provided_hts": "8483.22.7",
+        "classification_code": "8483.22.7",
+        "confidence": 0.9206858093505815,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_13596",
+        "provided_hts": "8471.35.2",
+        "classification_code": "8471.35.2",
+        "confidence": 0.94499405832814,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_6599",
+        "provided_hts": "8482.24.1",
+        "classification_code": "8482.24.1",
+        "confidence": 0.8970391121371314,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_26983",
+        "provided_hts": "6307.70.7",
+        "classification_code": "6307.70.7",
+        "confidence": 0.9080691357467068,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_26166",
+        "provided_hts": "8483.80.9",
+        "classification_code": "8483.80.9",
+        "confidence": 0.9748731208090997,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_22045",
+        "provided_hts": "8412.24.9",
+        "classification_code": "8412.24.9",
+        "confidence": 0.9572759631982357,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_16455",
+        "provided_hts": "8483.92.3",
+        "classification_code": "8483.92.3",
+        "confidence": 0.865176962512654,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_24307",
+        "provided_hts": "8482.20.5",
+        "classification_code": "8482.20.5",
+        "confidence": 0.9615662788614273,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_24887",
+        "provided_hts": "8482.41.8",
+        "classification_code": "8482.41.8",
+        "confidence": 0.9076647468386763,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_26422",
+        "provided_hts": "9403.88.5",
+        "classification_code": "9403.88.5",
+        "confidence": 0.948509785384277,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_25168",
+        "provided_hts": "8542.47.9",
+        "classification_code": "8542.47.9",
+        "confidence": 0.9654714754204649,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_22878",
+        "provided_hts": "8517.55.6",
+        "classification_code": "8517.55.6",
+        "confidence": 0.8540560319026648,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_8546",
+        "provided_hts": "8542.52.2",
+        "classification_code": "8542.52.2",
+        "confidence": 0.9483461006739629,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_24191",
+        "provided_hts": "8517.82.5",
+        "classification_code": "8517.82.5",
+        "confidence": 0.8665909926743147,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_27601",
+        "provided_hts": "8412.60.7",
+        "classification_code": "8412.60.7",
+        "confidence": 0.9757326151681236,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_9550",
+        "provided_hts": "8483.16.8",
+        "classification_code": "8483.16.8",
+        "confidence": 0.864695493590097,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_21527",
+        "provided_hts": "8482.29.9",
+        "classification_code": "8482.29.9",
+        "confidence": 0.9478086642225996,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_17823",
+        "provided_hts": "9403.30.9",
+        "classification_code": "9403.30.9",
+        "confidence": 0.8859382187733714,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_19534",
+        "provided_hts": "8483.14.8",
+        "classification_code": "8483.14.8",
+        "confidence": 0.945372351838081,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_25524",
+        "provided_hts": "8483.12.9",
+        "classification_code": "8483.12.9",
+        "confidence": 0.9682414044472609,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_15082",
+        "provided_hts": "8542.89.1",
+        "classification_code": "8542.89.1",
+        "confidence": 0.9080124333354029,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_3502",
+        "provided_hts": "8483.36.4",
+        "classification_code": "8483.36.4",
+        "confidence": 0.9573712585187207,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_25893",
+        "provided_hts": "6307.27.7",
+        "classification_code": "6307.27.7",
+        "confidence": 0.8571780702714676,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_24921",
+        "provided_hts": "8471.10.9",
+        "classification_code": "8471.10.9",
+        "confidence": 0.8753419608852719,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_618",
+        "provided_hts": "9401.67.8",
+        "classification_code": "9401.67.8",
+        "confidence": 0.9582716662288587,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_9729",
+        "provided_hts": "9403.78.5",
+        "classification_code": "9403.78.5",
+        "confidence": 0.9387669020158236,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_5400",
+        "provided_hts": "6307.32.4",
+        "classification_code": "6307.32.4",
+        "confidence": 0.9557469540644078,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_26759",
+        "provided_hts": "8542.74.3",
+        "classification_code": "8542.74.3",
+        "confidence": 0.8557823822670348,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_10591",
+        "provided_hts": "6307.79.6",
+        "classification_code": "6307.79.6",
+        "confidence": 0.9858424517873929,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_9339",
+        "provided_hts": "8482.51.2",
+        "classification_code": "8482.51.2",
+        "confidence": 0.9295362925666998,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_3574",
+        "provided_hts": "8517.58.1",
+        "classification_code": "8517.58.1",
+        "confidence": 0.9630773540721551,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_12509",
+        "provided_hts": "9403.39.2",
+        "classification_code": "9403.39.2",
+        "confidence": 0.9627262116920511,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_13441",
+        "provided_hts": "7318.14.0",
+        "classification_code": "7318.14.0",
+        "confidence": 0.9000919680418302,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_5618",
+        "provided_hts": "8483.17.0",
+        "classification_code": "8483.17.0",
+        "confidence": 0.9711379032764031,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_1688",
+        "provided_hts": "8481.11.8",
+        "classification_code": "8481.11.8",
+        "confidence": 0.9703309820388945,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_25293",
+        "provided_hts": "8471.80.2",
+        "classification_code": "8471.80.2",
+        "confidence": 0.9772778127466896,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_2567",
+        "provided_hts": "8482.22.1",
+        "classification_code": "8482.22.1",
+        "confidence": 0.897623186427497,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_20999",
+        "provided_hts": "8482.57.2",
+        "classification_code": "8482.57.2",
+        "confidence": 0.983566568689848,
+        "reasoning": "Classified as industrial_supplies"
+      },
+      {
+        "flow_id": "flow_18607",
+        "provided_hts": "9401.10.9",
+        "classification_code": "9401.10.9",
+        "confidence": 0.8618650568777817,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_5003",
+        "provided_hts": "8471.46.6",
+        "classification_code": "8471.46.6",
+        "confidence": 0.8800410840702582,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_17846",
+        "provided_hts": "8412.62.5",
+        "classification_code": "8412.62.5",
+        "confidence": 0.9487843822228741,
+        "reasoning": "Classified as machinery"
+      },
+      {
+        "flow_id": "flow_19161",
+        "provided_hts": "8471.97.2",
+        "classification_code": "8471.97.2",
+        "confidence": 0.8932973223428216,
+        "reasoning": "Classified as electronics"
+      },
+      {
+        "flow_id": "flow_15658",
+        "provided_hts": "9403.17.0",
+        "classification_code": "9403.17.0",
+        "confidence": 0.9892828060910165,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_11172",
+        "provided_hts": "9401.48.5",
+        "classification_code": "9401.48.5",
+        "confidence": 0.9885948068689223,
+        "reasoning": "Classified as consumer_goods"
+      },
+      {
+        "flow_id": "flow_10649",
+        "provided_hts": "8517.47.9",
+        "classification_code": "8517.47.9",
+        "confidence": 0.8892498063558427,
+        "reasoning": "Classified as electronics"
+      }
+    ],
+    "fleet_stats": {
+      "total_calls": 61,
+      "by_task": {
+        "market_analysis": 1,
+        "tariff_prediction": 10,
+        "classification": 50
+      },
+      "by_model": {},
+      "errors": 0
+    }
+  }
+}

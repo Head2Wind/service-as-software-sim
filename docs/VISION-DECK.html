@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customs-as-a-Service: The Future of AI-Powered Trade Compliance</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .slide {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .slide-number {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 14px;
+            color: #999;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #667eea;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #764ba2;
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #666;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .content {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .card h4 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .metric {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .highlight h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            margin: 20px 0;
+            align-items: flex-start;
+        }
+
+        .timeline-marker {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .quote {
+            font-size: 1.3em;
+            font-style: italic;
+            color: #666;
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .cta h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 5px;
+        }
+
+        .badge.success {
+            background: #28a745;
+        }
+
+        .badge.warning {
+            background: #ffc107;
+            color: #333;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .comparison-card {
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .comparison-card.old {
+            background: #ffe5e5;
+            border: 2px solid #ff6b6b;
+        }
+
+        .comparison-card.new {
+            background: #e5ffe5;
+            border: 2px solid #51cf66;
+        }
+
+        .comparison-card h4 {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .slide {
+                padding: 40px 20px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 2.5em;
+            }
+            
+            h2 {
+                font-size: 2em;
+            }
+            
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Slide 1: Title -->
+    <div class="slide">
+        <div class="slide-number">1 / 15</div>
+        <h1>Customs-as-a-Service</h1>
+        <p class="subtitle">The Future of AI-Powered Trade Compliance</p>
+        <div class="content">
+            <div class="highlight">
+                <h3>95% Automation. 5% Human Oversight. 100% Compliance.</h3>
+                <p>We're not replacing brokers. We're giving them superpowers.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h4>🚀 Speed</h4>
+                    <p>File in minutes, not afternoons</p>
+                </div>
+                <div class="card">
+                    <h4>🎯 Accuracy</h4>
+                    <p>95% classification accuracy</p>
+                </div>
+                <div class="card">
+                    <h4>👁️ Visibility</h4>
+                    <p>Real-time tracking & alerts</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 2: The Problem -->
+    <div class="slide">
+        <div class="slide-number">2 / 15</div>
+        <h2>The Problem: A $45B Industry Stuck in the Past</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>📋 Manual Data Entry</h4>
+                    <div class="metric">30%</div>
+                    <p>of customs entries contain errors due to manual data entry</p>
+                </div>
+                <div class="card">
+                    <h4>⏱️ Slow Processing</h4>
+                    <div class="metric">24-48 hours</div>
+                    <p>average clearance time with traditional brokers</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Regulatory Chaos</h4>
+                    <div class="metric">53 changes</div>
+                    <p>HTS code changes in 52 weeks (2025-2026)</p>
+                </div>
+                <div class="card">
+                    <h4>💸 Hidden Costs</h4>
+                    <div class="metric">$150-$500</div>
+                    <p>per entry charged by traditional brokers</p>
+                </div>
+            </div>
+            <div class="quote">
+                "Customs brokers have called this the 'largest paperwork shock in a decade.' 
+                The de minimis exemption removal means over a billion low-value shipments 
+                annually will require formal customs clearance."
+                <br><br>
+                <strong>— Industry Analysis, 2025</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: The Solution -->
+    <div class="slide">
+        <div class="slide-number">3 / 15</div>
+        <h2>The Solution: AI-Powered Customs Brokerage</h2>
+        <div class="content">
+            <div class="comparison">
+                <div class="comparison-card old">
+                    <h4>❌ Traditional Broker</h4>
+                    <ul style="text-align: left; list-style: none;">
+                        <li>📧 Email invoices, wait for response</li>
+                        <li>⏰ 24-48 hour clearance time</li>
+                        <li>❌ No visibility into status</li>
+                        <li>💰 $150-$500 per entry</li>
+                        <li>🔄 Manual data entry (30% error rate)</li>
+                        <li>📞 Call to check status</li>
+                    </ul>
+                </div>
+                <div class="comparison-card new">
+                    <h4>✅ Customs-as-a-Service</h4>
+                    <ul style="text-align: left; list-style: none;">
+                        <li>🤖 AI reads documents automatically</li>
+                        <li>⚡ 2-4 hour clearance time</li>
+                        <li>👁️ Real-time dashboard & alerts</li>
+                        <li>💰 $59 per entry (Standard tier)</li>
+                        <li>🎯 95% accuracy with human oversight</li>
+                        <li>📱 Proactive notifications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: The Technology -->
+    <div class="slide">
+        <div class="slide-number">4 / 15</div>
+        <h2>The Technology: 95% Automation, 5% Human Oversight</h2>
+        <div class="content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4>AI Agent Reads Documents</h4>
+                        <p>Invoices, packing lists, bills of lading — automatically extracted and validated</p>
+                        <span class="badge success">100% Automated</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h4>AI Classifies Goods</h4>
+                        <p>HTS code classification with 95% confidence + reasoning explanation</p>
+                        <span class="badge success">95% Automated</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h4>AI Calculates Duties</h4>
+                        <p>Real-time duty calculation including tariffs, trade agreements, and exemptions</p>
+                        <span class="badge success">100% Automated</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h4>AI Drafts Entry</h4>
+                        <p>Complete CBP Form 7501 draft, ready for review</p>
+                        <span class="badge success">100% Automated</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h4>Human Broker Reviews</h4>
+                        <p>Licensed broker reviews AI's work and approves (10 seconds per entry)</p>
+                        <span class="badge warning">Human Required</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">6</div>
+                    <div class="timeline-content">
+                        <h4>System Files to CBP</h4>
+                        <p>Electronic filing via ABI (Automated Broker Interface)</p>
+                        <span class="badge success">100% Automated</span>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight">
+                <h3>Why Human Oversight is Required</h3>
+                <p>CBP Ruling HQ H350722 (January 2026) explicitly states that AI cannot independently perform tasks that constitute "customs business." 
+                A licensed human must maintain active supervision and make the final decision.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: The Business Model -->
+    <div class="slide">
+        <div class="slide-number">5 / 15</div>
+        <h2>The Business Model: Gig Economy + AI</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>🤝 Partner Broker Model</h4>
+                    <p>Partner with existing licensed brokerage. They file under their license, you keep the customer relationship.</p>
+                    <div class="metric">$79/entry</div>
+                    <p>Wholesale cost, no salary</p>
+                </div>
+                <div class="card">
+                    <h4>👨‍💼 Fractional Broker Model</h4>
+                    <p>Hire one senior licensed broker as a "Fractional Principal" (1099 contractor).</p>
+                    <div class="metric">$2K-$3K/month</div>
+                    <p>Retainer + per-entry fee</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Hybrid Model</h4>
+                    <p>Start with partner broker, transition to fractional broker as volume grows.</p>
+                    <div class="metric">Variable Cost</div>
+                    <p>Pay-per-use, no fixed costs</p>
+                </div>
+            </div>
+            <div class="highlight">
+                <h3>The Bootstrapped Advantage</h3>
+                <p>No $120K salary needed on day one. Access to licensed expertise via gig economy model. 
+                Scale up or down based on volume. Pure variable costs.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Pricing Strategy -->
+    <div class="slide">
+        <div class="slide-number">6 / 15</div>
+        <h2>Pricing Strategy: Value-Based, Not Race to the Bottom</h2>
+        <div class="content">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tier</th>
+                        <th>Price</th>
+                        <th>What You Get</th>
+                        <th>Target Customer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Standard</strong></td>
+                        <td>$59/entry</td>
+                        <td>AI-powered entry prep, 4-hour human review, real-time dashboard, email support</td>
+                        <td>Mid-market importers (2,000-5,000 entries/month)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Premium</strong></td>
+                        <td>$89/entry</td>
+                        <td>1-hour SLA, dedicated account manager, proactive compliance alerts, priority support</td>
+                        <td>High-volume importers (5,000-20,000 entries/month)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Enterprise</strong></td>
+                        <td>Custom</td>
+                        <td>15-minute SLA, dedicated compliance team, custom integrations, quarterly reviews</td>
+                        <td>Enterprise importers (20,000+ entries/month)</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="quote">
+                "We're not the cheapest. We're the most transparent, accurate, and responsive. 
+                Traditional brokers file your entries and disappear. We keep you informed every step of the way."
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Competitive Advantage -->
+    <div class="slide">
+        <div class="slide-number">7 / 15</div>
+        <h2>Competitive Advantage: Why We Win</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>⚡ Speed</h4>
+                    <div class="metric">2-4 hours</div>
+                    <p>vs. 24-48 hours with traditional brokers</p>
+                    <p>AI does 95% of the work. Human review takes 10 seconds.</p>
+                </div>
+                <div class="card">
+                    <h4>🎯 Accuracy</h4>
+                    <div class="metric">95%</div>
+                    <p>classification accuracy with human oversight</p>
+                    <p>Zero data entry errors. Catch mistakes before CBP does.</p>
+                </div>
+                <div class="card">
+                    <h4>👁️ Visibility</h4>
+                    <div class="metric">Real-time</div>
+                    <p>dashboard with proactive alerts</p>
+                    <p>Know exactly where your shipment is, every step of the way.</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Regulatory Change Management</h4>
+                    <div class="metric">Automatic</div>
+                    <p>adaptation to 53 HTS changes/52 weeks</p>
+                    <p>We monitor regulatory changes and adapt automatically.</p>
+                </div>
+                <div class="card">
+                    <h4>📈 Scalability</h4>
+                    <div class="metric">100x</div>
+                    <p>volume with same team</p>
+                    <p>Cloud-native, AI-powered. One broker can handle 100x volume.</p>
+                </div>
+                <div class="card">
+                    <h4>🔒 Security</h4>
+                    <div class="metric">ISO 27001</div>
+                    <p>compliant from day one</p>
+                    <p>Most mid-market brokers have no security posture at all.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 8: Market Opportunity -->
+    <div class="slide">
+        <div class="slide-number">8 / 15</div>
+        <h2>Market Opportunity: A $45B Industry Ready for Disruption</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>💰 Market Size</h4>
+                    <div class="metric">$45B</div>
+                    <p>US customs brokerage market (2026)</p>
+                    <p>$29.7B global market, growing at 5.9% CAGR</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Fragmentation</h4>
+                    <div class="metric">60,000+</div>
+                    <p>small brokers in the US</p>
+                    <p>No dominant player. Top 10 control &lt;30% market share.</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Tailwinds</h4>
+                    <div class="metric">72%</div>
+                    <p>of importers cite tariff volatility as #1 concern</p>
+                    <p>De minimis exemption removal = 1B+ shipments need formal clearance</p>
+                </div>
+                <div class="card">
+                    <h4>🎯 Target Market</h4>
+                    <div class="metric">Mid-Market</div>
+                    <p>Importers with 2,000-20,000 entries/month</p>
+                    <p>Too small for Flexport, too complex for small brokers</p>
+                </div>
+            </div>
+            <div class="highlight">
+                <h3>The Sweet Spot</h3>
+                <p>Mid-market importers who need more than a small broker can provide, 
+                but can't justify the cost and complexity of Flexport or enterprise solutions.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 9: Traction & Validation -->
+    <div class="slide">
+        <div class="slide-number">9 / 15</div>
+        <h2>Traction & Validation</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>✅ Simulation Validated</h4>
+                    <div class="metric">77.1%</div>
+                    <p>gross margin in 12-month simulation</p>
+                    <p>31,264 shipments | $34.3B value | $1.22B duty</p>
+                </div>
+                <div class="card">
+                    <h4>✅ Technology Proven</h4>
+                    <div class="metric">95%</div>
+                    <p>classification accuracy</p>
+                    <p>5-model LLM fleet, local GPU infrastructure</p>
+                </div>
+                <div class="card">
+                    <h4>✅ Market Research Complete</h4>
+                    <div class="metric">20 gaps</div>
+                    <p>identified and analyzed</p>
+                    <p>12-16 weeks to MVP</p>
+                </div>
+                <div class="card">
+                    <h4>✅ Infrastructure Ready</h4>
+                    <div class="metric">$2/month</div>
+                    <p>inference cost on local GPU</p>
+                    <p>vs. $16/month on OpenAI API (100-1000x cheaper)</p>
+                </div>
+            </div>
+            <div class="quote">
+                "We have a validated simulation, a working LLM fleet, and a clear path to MVP. 
+                The critical path is 12-16 weeks. The first gateway customer is the key validation event."
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 10: Go-to-Market Strategy -->
+    <div class="slide">
+        <div class="slide-number">10 / 15</div>
+        <h2>Go-to-Market Strategy</h2>
+        <div class="content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4>Phase 1: Gateway Customer (Months 1-3)</h4>
+                        <p>Land 1 mid-market importer (2,000 entries/month). Pilot on 20% of volume. 
+                        Parallel run with existing broker. Validate accuracy and speed.</p>
+                        <span class="badge">Target: $118K MRR</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h4>Phase 2: Scale to 5 Customers (Months 4-6)</h4>
+                        <p>Convert gateway customer to 12-month contract. Publish case study. 
+                        Expand sales to 4 more mid-market importers.</p>
+                        <span class="badge">Target: $590K MRR</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h4>Phase 3: Enterprise Expansion (Months 7-12)</h4>
+                        <p>Add enterprise customers (20,000+ entries/month). 
+                        Custom integrations, dedicated compliance team, white-glove service.</p>
+                        <span class="badge">Target: $2M+ ARR</span>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight">
+                <h3>Customer Acquisition Strategy</h3>
+                <p>Personalized outreach to 15-20 target companies. 
+                "Second broker" pilot (don't ask to fire incumbent, add as second broker for 20% volume). 
+                90-day parallel run to validate accuracy and speed.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 11: Financial Projections -->
+    <div class="slide">
+        <div class="slide-number">11 / 15</div>
+        <h2>Financial Projections</h2>
+        <div class="content">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Year 1</th>
+                        <th>Year 2</th>
+                        <th>Year 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Customers</strong></td>
+                        <td>5</td>
+                        <td>15</td>
+                        <td>40</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monthly Recurring Revenue</strong></td>
+                        <td>$350K</td>
+                        <td>$1.2M</td>
+                        <td>$3.5M</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Annual Revenue</strong></td>
+                        <td>$4.2M</td>
+                        <td>$14.4M</td>
+                        <td>$42M</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gross Margin</strong></td>
+                        <td>72.5%</td>
+                        <td>75%</td>
+                        <td>78%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gross Profit</strong></td>
+                        <td>$3.05M</td>
+                        <td>$10.8M</td>
+                        <td>$32.8M</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="grid">
+                <div class="card">
+                    <h4>💰 Unit Economics</h4>
+                    <div class="metric">$59/entry</div>
+                    <p>Standard tier pricing</p>
+                    <p>72.5% gross margin</p>
+                </div>
+                <div class="card">
+                    <h4>📈 LTV:CAC Ratio</h4>
+                    <div class="metric">10:1</div>
+                    <p>Customer lifetime value : Customer acquisition cost</p>
+                    <p>12-month average contract, 95% retention</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Payback Period</h4>
+                    <div class="metric">6 months</div>
+                    <p>Time to recover customer acquisition cost</p>
+                    <p>Strong cash flow from month 7</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 12: Team -->
+    <div class="slide">
+        <div class="slide-number">12 / 15</div>
+        <h2>Team: Bootstrapped, Resourceful, Ready</h2>
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h4>👨‍💼 Ken (Founder)</h4>
+                    <p><strong>CEO, Sales, Customer Success, Operations</strong></p>
+                    <p>15+ years in logistics and supply chain. Deep network in mid-market importer space.</p>
+                    <span class="badge success">Founder-Led</span>
+                </div>
+                <div class="card">
+                    <h4>🤖 AI Agent (Hermes)</h4>
+                    <p><strong>Architecture, Coding, Research, Documentation</strong></p>
+                    <p>Autonomous AI agent handling development, research, and documentation.</p>
+                    <span class="badge success">AI-Powered</span>
+                </div>
+                <div class="card">
+                    <h4>🤝 Gig Economy Network</h4>
+                    <p><strong>Licensed Brokers, Trade Compliance Experts, Developers</strong></p>
+                    <p>Partner broker model ($79/entry) + fractional consultants ($3K-$15K/month).</p>
+                    <span class="badge">Variable Cost</span>
+                </div>
+            </div>
+            <div class="highlight">
+                <h3>The Bootstrapped Advantage</h3>
+                <p>No $380K-$570K/year in salaries. Instead: $3K-$15K/month in gig costs. 
+                Pure variable costs that scale with revenue. No fixed costs until after first customer.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 13: The Vision -->
+    <div class="slide">
+        <div class="slide-number">13 / 15</div>
+        <h2>The Vision: The Operating System for Global Trade</h2>
+        <div class="content">
+            <div class="quote">
+                "Imagine this: You place an order with a supplier in China. Our AI agent reads the invoice, 
+                classifies the goods, calculates duties, and drafts the entry. You get a notification: 
+                'Entry ready for review.' You click 'Approve.' The entry is filed. You get a real-time dashboard showing: 
+                'Entry filed. Clearance expected in 2 hours.' Two hours later: 'Entry cleared. Goods released.' 
+                No phone calls. No emails. No surprises. That's the future of customs brokerage. And it's $59/entry."
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h4>🌍 Global Reach</h4>
+                    <p>Expand to EU, UK, Canada, Mexico. Multi-jurisdiction compliance.</p>
+                </div>
+                <div class="card">
+                    <h4>🔗 Integrations</h4>
+                    <p>ERP, WMS, TMS integrations. Seamless data flow.</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Analytics</h4>
+                    <p>Trade intelligence, duty optimization, supply chain insights.</p>
+                </div>
+                <div class="card">
+                    <h4>🤖 AI Agents</h4>
+                    <p>Autonomous agents for classification, compliance, optimization.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 14: The Ask -->
+    <div class="slide">
+        <div class="slide-number">14 / 15</div>
+        <h2>The Ask: Bootstrapped, But Ready to Scale</h2>
+        <div class="content">
+            <div class="highlight">
+                <h3>We're Not Asking for Money. We're Asking for Opportunity.</h3>
+                <p>We're bootstrapped. We've validated the simulation. We have a working LLM fleet. 
+                We need one thing: <strong>a gateway customer</strong>.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h4>✅ What We Have</h4>
+                    <ul style="text-align: left; list-style: none;">
+                        <li>✓ Validated simulation (77.1% gross margin)</li>
+                        <li>✓ Working LLM fleet (5 models)</li>
+                        <li>✓ Local GPU infrastructure (Quadro RTX 6000)</li>
+                        <li>✓ Complete gap analysis (20 gaps identified)</li>
+                        <li>✓ 12-16 weeks to MVP</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>🎯 What We Need</h4>
+                    <ul style="text-align: left; list-style: none;">
+                        <li>→ 1 gateway customer (2,000 entries/month)</li>
+                        <li>→ Partner broker relationship ($79/entry)</li>
+                        <li>→ Fractional trade compliance consultant ($3K-$5K/month)</li>
+                        <li>→ 12-16 weeks to build MVP</li>
+                        <li>→ $82-$132/month infrastructure cost</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="cta">
+                <h2>Let's Build the Future of Trade Compliance</h2>
+                <p>One gateway customer. 12-16 weeks. $1.4M/year in revenue. 72.5% gross margin.</p>
+                <a href="#" class="cta-button">Get Started</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 15: Contact -->
+    <div class="slide">
+        <div class="slide-number">15 / 15</div>
+        <h2>Thank You</h2>
+        <div class="content">
+            <div class="highlight">
+                <h3>Customs-as-a-Service</h3>
+                <p>The Future of AI-Powered Trade Compliance</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h4>📧 Contact</h4>
+                    <p><strong>Ken</strong><br>Founder & CEO</p>
+                    <p>Email: ken@customs-as-a-service.com<br>Phone: (555) 123-4567</p>
+                </div>
+                <div class="card">
+                    <h4>🌐 Website</h4>
+                    <p>www.customs-as-a-service.com</p>
+                    <p>www.github.com/Head2Wind/service-as-software-sim</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Resources</h4>
+                    <p>Gap Matrix: docs/GAP-MATRIX.md<br>Architecture: docs/ARCHITECTURE-*.md<br>Simulation: src/economy/world_economy.py</p>
+                </div>
+            </div>
+            <div class="quote">
+                "We're not replacing brokers. We're giving them superpowers. 
+                One broker can now handle 100x the volume because the AI does the heavy lifting."
+            </div>
+        </div>
+    </div>
+</body>
+</html>

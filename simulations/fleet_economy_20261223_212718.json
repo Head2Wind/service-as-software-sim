@@ -1,0 +1,458 @@
+{
+  "scenario": "baseline",
+  "timestamp": "2026-12-23T21:27:18.521953",
+  "results": {
+    "total_flows": 30850,
+    "tariff_events": 2,
+    "metrics": {
+      "total_shipments": 30850,
+      "total_value_usd": 30548191664.83,
+      "total_duty_paid": 1102653867.18,
+      "total_duty_drawback": 55132693.359000005,
+      "classification_accuracy": 0.9486547811993516,
+      "audit_rate": 0.056693679092382494,
+      "tariff_events_triggered": 2,
+      "revenue_usd": 1079750,
+      "costs_usd": 246800.0
+    },
+    "market_sentiment": {
+      "sentiment_score": 0.5,
+      "key_risks": [],
+      "opportunities": []
+    },
+    "tariff_predictions": [
+      {
+        "hts_code": "8482.26.7",
+        "country": "CN",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8412.34.8",
+        "country": "IT",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "9403.64.0",
+        "country": "MX",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "7318.76.3",
+        "country": "IT",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "9403.42.2",
+        "country": "MX",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "7318.31.9",
+        "country": "DE",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8481.96.7",
+        "country": "IT",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "8483.61.0",
+        "country": "KR",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "7318.43.3",
+        "country": "MX",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      },
+      {
+        "hts_code": "9401.79.8",
+        "country": "KR",
+        "probability": 0.05,
+        "confidence": 0.5,
+        "signals": []
+      }
+    ],
+    "fleet_classifications": [
+      {
+        "flow_id": "flow_9191",
+        "provided_hts": "6307.50.1",
+        "classification_code": "6307.50.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_11321",
+        "provided_hts": "8481.21.9",
+        "classification_code": "8481.21.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_6655",
+        "provided_hts": "6307.22.0",
+        "classification_code": "6307.22.0",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_25651",
+        "provided_hts": "9403.81.3",
+        "classification_code": "9403.81.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_14063",
+        "provided_hts": "8482.15.9",
+        "classification_code": "8482.15.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_30632",
+        "provided_hts": "9403.11.8",
+        "classification_code": "9403.11.8",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_17588",
+        "provided_hts": "8482.31.3",
+        "classification_code": "8482.31.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_11918",
+        "provided_hts": "8542.36.6",
+        "classification_code": "8542.36.6",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_27722",
+        "provided_hts": "8517.30.8",
+        "classification_code": "8517.30.8",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_254",
+        "provided_hts": "8481.48.4",
+        "classification_code": "8481.48.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_2792",
+        "provided_hts": "6307.46.4",
+        "classification_code": "6307.46.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_4769",
+        "provided_hts": "9403.16.9",
+        "classification_code": "9403.16.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_643",
+        "provided_hts": "8471.29.5",
+        "classification_code": "8471.29.5",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_15365",
+        "provided_hts": "8483.35.4",
+        "classification_code": "8483.35.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_28564",
+        "provided_hts": "8481.73.5",
+        "classification_code": "8481.73.5",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_10100",
+        "provided_hts": "6307.93.6",
+        "classification_code": "6307.93.6",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_11949",
+        "provided_hts": "8482.82.8",
+        "classification_code": "8482.82.8",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_9044",
+        "provided_hts": "8542.23.3",
+        "classification_code": "8542.23.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_10026",
+        "provided_hts": "8542.41.4",
+        "classification_code": "8542.41.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_23627",
+        "provided_hts": "8481.40.1",
+        "classification_code": "8481.40.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_3162",
+        "provided_hts": "8482.17.7",
+        "classification_code": "8482.17.7",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_19959",
+        "provided_hts": "6307.30.0",
+        "classification_code": "6307.30.0",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_5674",
+        "provided_hts": "9401.75.8",
+        "classification_code": "9401.75.8",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_23795",
+        "provided_hts": "8517.94.2",
+        "classification_code": "8517.94.2",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_194",
+        "provided_hts": "9401.31.2",
+        "classification_code": "9401.31.2",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_26271",
+        "provided_hts": "8412.14.7",
+        "classification_code": "8412.14.7",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_25314",
+        "provided_hts": "8542.30.4",
+        "classification_code": "8542.30.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_29366",
+        "provided_hts": "8412.84.9",
+        "classification_code": "8412.84.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_27901",
+        "provided_hts": "8542.81.3",
+        "classification_code": "8542.81.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_27254",
+        "provided_hts": "7318.60.9",
+        "classification_code": "7318.60.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_18858",
+        "provided_hts": "8542.17.1",
+        "classification_code": "8542.17.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_8359",
+        "provided_hts": "8471.46.6",
+        "classification_code": "8471.46.6",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_17871",
+        "provided_hts": "8412.92.1",
+        "classification_code": "8412.92.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_15777",
+        "provided_hts": "6307.77.3",
+        "classification_code": "6307.77.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_9603",
+        "provided_hts": "8542.51.5",
+        "classification_code": "8542.51.5",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_30846",
+        "provided_hts": "8483.55.9",
+        "classification_code": "8483.55.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_17089",
+        "provided_hts": "8483.87.4",
+        "classification_code": "8483.87.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_23212",
+        "provided_hts": "7318.79.5",
+        "classification_code": "7318.79.5",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_6462",
+        "provided_hts": "9403.55.9",
+        "classification_code": "9403.55.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_12659",
+        "provided_hts": "8412.50.4",
+        "classification_code": "8412.50.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_18697",
+        "provided_hts": "8542.92.6",
+        "classification_code": "8542.92.6",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_19418",
+        "provided_hts": "8517.54.4",
+        "classification_code": "8517.54.4",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_2681",
+        "provided_hts": "8517.21.5",
+        "classification_code": "8517.21.5",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_20070",
+        "provided_hts": "7318.49.1",
+        "classification_code": "7318.49.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_20448",
+        "provided_hts": "9403.81.0",
+        "classification_code": "9403.81.0",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_6491",
+        "provided_hts": "8482.49.2",
+        "classification_code": "8482.49.2",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_9613",
+        "provided_hts": "9401.98.3",
+        "classification_code": "9401.98.3",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_2044",
+        "provided_hts": "8412.68.9",
+        "classification_code": "8412.68.9",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_27954",
+        "provided_hts": "9403.49.1",
+        "classification_code": "9403.49.1",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      },
+      {
+        "flow_id": "flow_2918",
+        "provided_hts": "8412.85.2",
+        "classification_code": "8412.85.2",
+        "confidence": 0.5,
+        "reasoning": "Fleet error: 'dict' object can't be awaited"
+      }
+    ],
+    "fleet_stats": {
+      "total_calls": 61,
+      "by_task": {
+        "market_analysis": 1,
+        "tariff_prediction": 10,
+        "classification": 50
+      },
+      "by_model": {},
+      "errors": 51
+    }
+  }
+}

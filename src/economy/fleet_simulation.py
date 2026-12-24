@@ -87,7 +87,7 @@ class FleetAwareEconomySim(VirtualWorldEconomy):
         
         try:
             model = self.fleet_tasks["classification"]
-            response = await self.fleet_router.complete(prompt, model=model)
+            response = self.fleet_router.complete(prompt, model=model)
             
             # Parse response (simplified)
             # In reality, would parse JSON from LLM response
@@ -185,7 +185,7 @@ class FleetAwareEconomySim(VirtualWorldEconomy):
         
         try:
             model = self.fleet_tasks["market_analysis"]
-            response = await self.fleet_router.complete(prompt, model=model)
+            response = self.fleet_router.complete(prompt, model=model)
             
             # Parse response (simplified)
             return {

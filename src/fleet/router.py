@@ -5,6 +5,7 @@ Connects to the local GPU fleet at http://10.11.12.175:4010
 Routes requests to available models with load balancing.
 """
 
+import os
 import requests
 import json
 from typing import Dict, List, Optional, Any
@@ -13,24 +14,39 @@ from typing import Dict, List, Optional, Any
 class FleetRouter:
     """Routes LLM requests to the GPU fleet."""
     
-    def __init__(self, base_url: str = "http://10.11.12.175:4010"):
+    # Known fleet models (from previous discovery / documentation)
+    KNOWN_MODELS = [
+        "qwen3.8-27b-64k",
+        "qwen3.8-27b-64k-slot2",
+        "qwen3.8-27b-64k-slot3",
+        "qwen3.8-27b-64k-slot4",
+        "qwen3.8-27b-64k-slot5",
+    ]
+    
+    def __init__(self, base_url: str = "http://10.11.12.175:4010", api_key: Optional[str] = None):
         self.base_url = base_url
+        self.api_key = api_key or os.environ.get("FLEET_API_KEY")
         self.models: List[str] = []
         self._discover_models()
     
     def _discover_models(self):
         """Discover available models on the fleet."""
         try:
-            resp = requests.get(f"{self.base_url}/v1/models", timeout=5)
+            headers = {}
+            if self.api_key:
+                headers["Authorization"] = f"Bearer {self.api_key}"
+            
+            resp = requests.get(f"{self.base_url}/v1/models", timeout=5, headers=headers)
             if resp.status_code == 200:
                 data = resp.json()
                 self.models = [m["id"] for m in data.get("data", [])]
+                print(f"Fleet discovery: found {len(self.models)} models")
             else:
-                print(f"Fleet discovery failed: {resp.status_code}")
-                self.models = []
+                print(f"Fleet discovery failed: {resp.status_code}, using known models")
+                self.models = self.KNOWN_MODELS.copy()
         except Exception as e:
-            print(f"Fleet connection error: {e}")
-            self.models = []
+            print(f"Fleet connection error: {e}, using known models")
+            self.models = self.KNOWN_MODELS.copy()
     
     def complete(
         self,
@@ -64,11 +80,16 @@ class FleetRouter:
             "temperature": temperature
         }
         
+        headers = {"Content-Type": "application/json"}
+        if self.api_key:
+            headers["Authorization"] = f"Bearer {self.api_key}"
+        
         try:
             resp = requests.post(
                 f"{self.base_url}/v1/chat/completions",
                 json=payload,
-                timeout=30
+                timeout=30,
+                headers=headers
             )
             
             if resp.status_code == 200:
@@ -87,7 +108,11 @@ class FleetRouter:
     def health_check(self) -> Dict[str, Any]:
         """Check fleet health."""
         try:
-            resp = requests.get(f"{self.base_url}/health", timeout=5)
+            headers = {}
+            if self.api_key:
+                headers["Authorization"] = f"Bearer {self.api_key}"
+            
+            resp = requests.get(f"{self.base_url}/health", timeout=5, headers=headers)
             return {
                 "healthy": resp.status_code == 200,
                 "status": resp.json() if resp.status_code == 200 else None,

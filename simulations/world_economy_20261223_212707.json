@@ -1,0 +1,19 @@
+{
+  "scenario": "baseline",
+  "timestamp": "2026-12-23T21:27:07.465642",
+  "results": {
+    "total_flows": 33264,
+    "tariff_events": 2,
+    "metrics": {
+      "total_shipments": 33264,
+      "total_value_usd": 32927495415.14,
+      "total_duty_paid": 1164483392.6,
+      "total_duty_drawback": 58224169.629999995,
+      "classification_accuracy": 0.9504268879268879,
+      "audit_rate": 0.0591029341029341,
+      "tariff_events_triggered": 2,
+      "revenue_usd": 1164240,
+      "costs_usd": 266112.0
+    }
+  }
+}

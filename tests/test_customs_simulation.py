@@ -10,6 +10,7 @@ Tests:
 import asyncio
 import sys
 from pathlib import Path
+import pytest
 
 # Add src to path
 sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -19,6 +20,7 @@ from src.prediction.chance_o_meter import ChanceOMeter
 from src.fleet.router import FleetRouter
 
 
+@pytest.mark.asyncio
 async def test_regulatory_feeds():
     """Test regulatory data feed integration."""
     
@@ -61,6 +63,7 @@ async def test_regulatory_feeds():
     print("\n✓ Regulatory feeds test complete")
 
 
+@pytest.mark.asyncio
 async def test_chance_o_meter():
     """Test Chance-o-Meter predictions."""
     
@@ -103,6 +106,7 @@ async def test_chance_o_meter():
     print("\n✓ Chance-o-Meter test complete")
 
 
+@pytest.mark.asyncio
 async def test_integration():
     """Test integration of feeds + chance-o-meter."""
     
